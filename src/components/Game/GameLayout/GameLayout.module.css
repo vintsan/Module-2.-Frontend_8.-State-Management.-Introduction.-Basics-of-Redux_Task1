@@ -1,0 +1,31 @@
+.container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 24px;
+	min-height: 100vh;
+	padding: 40px 16px;
+	background-color: #1a1a2e;
+	color: #eee;
+}
+
+.restartButton {
+	padding: 12px 32px;
+	font-size: 18px;
+	font-weight: 600;
+	color: #fff;
+	background-color: #e94560;
+	border: none;
+	border-radius: 8px;
+	cursor: pointer;
+	transition: background-color 0.2s;
+}
+
+.restartButton:hover {
+	background-color: #c73e54;
+}
+
+.restartButton:focus {
+	outline: 2px solid #fff;
+	outline-offset: 2px;
+}
